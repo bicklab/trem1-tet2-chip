@@ -69,9 +69,7 @@ Quality control and analysis was performed for both. Cells with >25% mitochondri
 
 ## Modeling TET2 clone size in the gTREM1 interaction analysis
 
-The analysis included TET2-CHIP carriers and participants without CHIP. We calculated variant allele fraction (VAF) tertiles among carriers only and assigned each participant a clone-size score of 0 (no CHIP), 1 (lowest VAF tertile), 2 (middle tertile), or 3 (highest tertile).
-
-We entered the 0–3 score as a single numeric term in the Cox model, without further transformation or standardization, and tested its interaction with gTREM1, which was Z-standardized within each cohort. The interaction HR was 1.07 (P = 1.8 × 10⁻⁴). Under this coding, each one-category increase multiplies the incident CVD HR associated with a 1-SD higher gTREM1 by 1.07. This trend includes the transition from no CHIP to the lowest VAF tertile as well as transitions between tertiles among carriers.
+The analysis included TET2-CHIP carriers and participants without CHIP. We calculated variant allele fraction (VAF) tertiles among carriers only and assigned each participant a clone-size score of 0 (no CHIP), 1 (lowest VAF tertile), 2 (middle tertile), or 3 (highest tertile). We entered the 0–3 score as a single numeric term in the Cox model and tested its interaction with gTREM1. The interaction HR was 1.07 (P = 1.8 × 10-4). Under this coding, each one-category increase multiplies the incident CVD HR associated with a 1-SD higher gTREM1 by 1.07. This trend includes the transition from no CHIP to the lowest VAF tertile as well as transitions between tertiles among carriers.
 
 ## Association between gTREM1 and CVD incidence
 BioVU Code available in: [BioVU code](https://github.com/bicklab/trem1-tet2-chip/blob/main/KZ_TREM1_CVD_BioVU.r)
