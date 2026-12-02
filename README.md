@@ -58,6 +58,9 @@ Code:
          --destination "project-GbjJ860J2p5ZJqZKZZVY883Z:/omics_pred/score_files/" \
          --tag plink2_score \
          -y
+## Predictive performance of the plasma TREM1 genetic score
+
+The 49-SNP gTREM1 score was developed using SomaScan measurements of plasma TREM1 in the INTERVAL cohort (n = 3,175), where it explained 16.6% of the variance in measured plasma TREM1 levels (R² = 0.166). In the independent Fenland validation cohort (n = 8,832), the score explained 9.7% of the variance (R² = 0.097), with a Spearman correlation of 0.31 between predicted and measured levels. 
 
 ## Supplementary Methods
 For the adipose tissue, data derive from the HATIM cohort (NCT04451980; Bailin et al., Front Immunol 2023; GEO: GSE198809), with CHIP genotyping as previously reported (Parker et al., eLife 2025, doi:10.7554/eLife.109131.1). Abdominal subcutaneous adipose tissue (~5 g) was collected by mini-liposuction approximately 3 cm lateral to the umbilicus using a 2.1 mm blunt side-ported catheter. Tissue was dissociated with collagenase D (2 mg/mL) on a gentleMACS dissociator; the stromal vascular fraction was isolated by Ficoll-Paque density gradient and cryopreserved in FBS with 10% DMSO. Samples were labeled with TotalSeq-C hashtag and surface-marker antibodies and multiplexed in groups of four. Libraries were generated with the 10x Chromium Single Cell 5′ assay and sequenced on an Illumina NovaSeq 6000 S2. Reads were aligned to hg38 (STAR v2.7.2a) and counted with CellRanger v6.0.0; samples were genetically demultiplexed with Souporcell and ambient RNA removed with SoupX.
