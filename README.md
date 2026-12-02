@@ -67,6 +67,11 @@ For the adipose tissue, data derive from the HATIM cohort (NCT04451980; Bailin e
 For the whole blood, whole blood was lysed with ACK buffer to deplete erythrocytes, preserving granulocytes. Libraries were prepared with the 10x Genomics 3′ v3 kit and sequenced on an Illumina NovaSeq targeting 20,000 reads per cell.
 Quality control and analysis was performed for both. Cells with >25% mitochondrial reads, <800 total transcripts, or <200 detected genes were removed. Hashtag oligonucleotides were assigned with HTODemux and doublets identified with DoubletFinder (v2.0.3). Analyses used Seurat (v4.4.0) with Harmony (v0.1.1) batch correction. Cell types were annotated per the reference with scType v1.0. Donors contributing <30 cells to a given subset were excluded from compositional analysis, consistent with the source atlas. Compositional comparisons used donor-level Wilcoxon rank-sum tests with Benjamini-Hochberg correction.
 
+## Modeling TET2 clone size in the gTREM1 interaction analysis
+
+The analysis included TET2-CHIP carriers and participants without CHIP. We calculated variant allele fraction (VAF) tertiles among carriers only and assigned each participant a clone-size score of 0 (no CHIP), 1 (lowest VAF tertile), 2 (middle tertile), or 3 (highest tertile).
+
+We entered the 0–3 score as a single numeric term in the Cox model, without further transformation or standardization, and tested its interaction with gTREM1, which was Z-standardized within each cohort. The interaction HR was 1.07 (P = 1.8 × 10⁻⁴). Under this coding, each one-category increase multiplies the incident CVD HR associated with a 1-SD higher gTREM1 by 1.07. This trend includes the transition from no CHIP to the lowest VAF tertile as well as transitions between tertiles among carriers.
 
 ## Association between gTREM1 and CVD incidence
 BioVU Code available in: [BioVU code](https://github.com/bicklab/trem1-tet2-chip/blob/main/KZ_TREM1_CVD_BioVU.r)
